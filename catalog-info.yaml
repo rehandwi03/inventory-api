@@ -1,0 +1,15 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: inventory-api
+  description: Inventory reservation and listing service.
+  annotations:
+    github.com/project-slug: rehandwi03/inventory-api
+    argocd/app-name: inventory-api
+    backstage.io/kubernetes-namespace: apps
+    backstage.io/kubernetes-label-selector: app.kubernetes.io/name=inventory-api
+spec:
+  type: service
+  lifecycle: experimental
+  owner: rehandwi03
+  system: commerce

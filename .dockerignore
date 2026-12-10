@@ -1,0 +1,6 @@
+.git
+.github
+deploy
+catalog-info.yaml
+README.md
+*.md
