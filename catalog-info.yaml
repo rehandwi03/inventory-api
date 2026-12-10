@@ -11,5 +11,5 @@ metadata:
 spec:
   type: service
   lifecycle: experimental
-  owner: rehandwi03
+  owner: commerce-team
   system: commerce
